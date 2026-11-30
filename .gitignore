@@ -1,0 +1,14 @@
+# Personal runtime data & private profile
+profile.json
+all_matched.csv
+all_matched_backup.csv
+seen_jobs.json
+run.log
+Matched_Jobs_*.txt
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env

@@ -1,0 +1,13 @@
+{
+  "ollama_host": "http://localhost:11434",
+  "ollama_model": "qwen2.5:14b",
+  "candidate_summary": "Computer Science graduate with experience in HL7 v2, FHIR R4, Mirth Connect, SQL, Python, Docker, and 3-5 years of IT troubleshooting. No active Epic certification yet (must allow certification after hire).",
+  "target_locations": "United States (35 approved states + DC) or English-speaking Canada",
+  "excluded_locations": "Quebec (QC), AK, HI, MS, WV, WY, AL, AR, KY, OK, NM, NV, SD, NE, DE, LA, Puerto Rico, Guam",
+  "target_roles": "Entry-level or junior-to-mid (0-3 years experience, or no specific years mentioned) IT, Application Support, Systems Analyst, System Admin, EHR/Clinical Systems, Network/Hardware, or Data Analyst roles at a Hospital or Healthcare system—even if HL7, FHIR, or Epic are not explicitly mentioned.",
+  "dealbreakers": "Requires 5+ years of experience; strictly requires active Epic/clinical certification prior to hire/application (do NOT reject if preferred or obtained within 6-12 months of hire); requires US Citizenship or Green Card only; Student Assistant roles.",
+  "fallback_keywords": [
+    "hl7", "fhir", "mirth", "interface", "interoperability",
+    "bridges", "application analyst", "systems analyst", "system admin", "it analyst"
+  ]
+}
